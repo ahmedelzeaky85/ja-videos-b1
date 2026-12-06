@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "ja-b1-day05-s01",
+   "ja": "駅までどう行けばいいですか。",
+   "ar": "أروح المحطة إزاي؟",
+   "bytes": 19968
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "ja-b1-day05-s02",
+   "ja": "この道をまっすぐ行ってください。",
+   "ar": "امشي على طول في الطريق ده",
+   "bytes": 19584
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "ja-b1-day05-s03",
+   "ja": "二つ目の角を右に曲がってください。",
+   "ar": "خد يمين عند تاني ناصية",
+   "bytes": 31872
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "ja-b1-day05-s04",
+   "ja": "郵便局の隣にあります。",
+   "ar": "جنب مكتب البريد",
+   "bytes": 21888
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "ja-b1-day05-s05",
+   "ja": "歩いて十分かかります。",
+   "ar": "10 دقايق مشي",
+   "bytes": 15168
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "ja-b1-day05-s06",
+   "ja": "ここからは見えません。",
+   "ar": "مش باين من هنا",
+   "bytes": 16512
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "ja-b1-day05-s07",
+   "ja": "大きな交差点を渡ってください。",
+   "ar": "عدّي التقاطع الكبير",
+   "bytes": 24192
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "ja-b1-day05-s08",
+   "ja": "その建物は古いです。",
+   "ar": "العمارة دي قديمة",
+   "bytes": 18432
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "ja-b1-day05-s09",
+   "ja": "分からなくなったら聞いてください。",
+   "ar": "لو تهت اسأل",
+   "bytes": 22272
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "ja-b1-day05-s10",
+   "ja": "親切に教えてくれてありがとうございます。",
+   "ar": "شكراً إنك شرحتلي بلطف",
+   "bytes": 23808
+  }
+ ]
+}

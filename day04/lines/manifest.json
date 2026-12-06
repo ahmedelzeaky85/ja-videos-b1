@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "ja-b1-day04-s01",
+   "ja": "この電車は新宿に行きますか。",
+   "ar": "القطار ده بيروح شينجوكو؟",
+   "bytes": 27072
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "ja-b1-day04-s02",
+   "ja": "途中で乗り換えが必要です。",
+   "ar": "محتاج تغيير في النص",
+   "bytes": 21504
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "ja-b1-day04-s03",
+   "ja": "次は渋谷です。",
+   "ar": "المحطة اللي جاية شيبويا",
+   "bytes": 17664
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "ja-b1-day04-s04",
+   "ja": "急行に乗ったほうが速いです。",
+   "ar": "القطار السريع أسرع",
+   "bytes": 19008
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "ja-b1-day04-s05",
+   "ja": "何番線から出ますか。",
+   "ar": "بيطلع من رصيف كام؟",
+   "bytes": 16704
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "ja-b1-day04-s06",
+   "ja": "三番線です。",
+   "ar": "من رصيف 3",
+   "bytes": 10752
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "ja-b1-day04-s07",
+   "ja": "この席は空いていますか。",
+   "ar": "الكرسي ده فاضي؟",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "ja-b1-day04-s08",
+   "ja": "混んでいて座れませんでした。",
+   "ar": "كان زحمة ومعرفتش أقعد",
+   "bytes": 20544
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "ja-b1-day04-s09",
+   "ja": "電車が十分遅れています。",
+   "ar": "القطار متأخر 10 دقايق",
+   "bytes": 27072
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "ja-b1-day04-s10",
+   "ja": "終電は何時ですか。",
+   "ar": "آخر قطار الساعة كام؟",
+   "bytes": 21888
+  }
+ ]
+}
