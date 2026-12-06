@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "ja-b1-day09-s01",
+   "ja": "会議は十時から始まります。",
+   "ar": "الاجتماع بيبدأ من 10",
+   "bytes": 17472
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "ja-b1-day09-s02",
+   "ja": "資料を送っておきます。",
+   "ar": "هبعتلك الملفات",
+   "bytes": 16128
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "ja-b1-day09-s03",
+   "ja": "今日は残業しなければなりません。",
+   "ar": "النهاردة لازم أشتغل أوفر تايم",
+   "bytes": 19392
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "ja-b1-day09-s04",
+   "ja": "上司に報告しました。",
+   "ar": "بلّغت المدير",
+   "bytes": 17664
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "ja-b1-day09-s05",
+   "ja": "この仕事は私が担当しています。",
+   "ar": "الشغل ده أنا مسؤول عنه",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "ja-b1-day09-s06",
+   "ja": "締め切りは来週の金曜日です。",
+   "ar": "آخر ميعاد الجمعة الجاية",
+   "bytes": 17472
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "ja-b1-day09-s07",
+   "ja": "同僚と協力して進めます。",
+   "ar": "بمشي الشغل بالتعاون مع الزمايل",
+   "bytes": 23232
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "ja-b1-day09-s08",
+   "ja": "問題があれば早く相談してください。",
+   "ar": "لو في مشكلة استشيرني بدري",
+   "bytes": 36864
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "ja-b1-day09-s09",
+   "ja": "休みを取るつもりです。",
+   "ar": "ناوي آخد أجازة",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "ja-b1-day09-s10",
+   "ja": "お疲れさまでした。",
+   "ar": "مجهود مشكور",
+   "bytes": 13824
+  }
+ ]
+}

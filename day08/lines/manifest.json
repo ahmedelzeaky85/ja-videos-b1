@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "ja-b1-day08-s01",
+   "ja": "この料理はどうやって作りますか。",
+   "ar": "الطبق ده بيتعمل إزاي؟",
+   "bytes": 25344
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "ja-b1-day08-s02",
+   "ja": "まず玉ねぎを切ります。",
+   "ar": "الأول نقطع البصل",
+   "bytes": 19584
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "ja-b1-day08-s03",
+   "ja": "それから鍋で煮ます。",
+   "ar": "بعدين نسلقه في الحلة",
+   "bytes": 16512
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "ja-b1-day08-s04",
+   "ja": "塩と胡椒を少し入れます。",
+   "ar": "نضيف ملح وفلفل شوية",
+   "bytes": 21888
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "ja-b1-day08-s05",
+   "ja": "味はどうですか。",
+   "ar": "الطعم إيه رأيك؟",
+   "bytes": 15552
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "ja-b1-day08-s06",
+   "ja": "少し甘いですね。",
+   "ar": "حلو شوية",
+   "bytes": 17664
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "ja-b1-day08-s07",
+   "ja": "もう少し醤油を足しましょう。",
+   "ar": "خلينا نزود صويا شوية",
+   "bytes": 17664
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "ja-b1-day08-s08",
+   "ja": "エジプト料理は豆をよく使います。",
+   "ar": "الأكل المصري بيستخدم البقول كتير",
+   "bytes": 23808
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "ja-b1-day08-s09",
+   "ja": "日本料理は見た目がきれいです。",
+   "ar": "الأكل الياباني شكله حلو",
+   "bytes": 28032
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "ja-b1-day08-s10",
+   "ja": "自分で作るほうが安いです。",
+   "ar": "لو تعمله بنفسك أرخص",
+   "bytes": 24384
+  }
+ ]
+}
