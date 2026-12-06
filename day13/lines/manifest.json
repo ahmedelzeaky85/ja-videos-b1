@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "ja-b1-day13-s01",
+   "ja": "週末に京都へ行くつもりです。",
+   "ar": "ناوي أروح كيوتو في الويك إند",
+   "bytes": 20928
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "ja-b1-day13-s02",
+   "ja": "新幹線の切符を買いました。",
+   "ar": "اشتريت تذكرة الشينكانسن",
+   "bytes": 20352
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "ja-b1-day13-s03",
+   "ja": "このお寺は有名です。",
+   "ar": "المعبد ده مشهور",
+   "bytes": 19968
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "ja-b1-day13-s04",
+   "ja": "写真を撮ってもいいですか。",
+   "ar": "ممكن أصور؟",
+   "bytes": 14592
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "ja-b1-day13-s05",
+   "ja": "人が多くて混んでいます。",
+   "ar": "الناس كتير والزحمة شديدة",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "ja-b1-day13-s06",
+   "ja": "お土産を買いたいです。",
+   "ar": "عايز أشتري هدايا",
+   "bytes": 17664
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "ja-b1-day13-s07",
+   "ja": "ここは静かで落ち着きます。",
+   "ar": "المكان هنا هادي وبيريّح",
+   "bytes": 19968
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "ja-b1-day13-s08",
+   "ja": "一泊だけ泊まります。",
+   "ar": "هبات ليلة واحدة بس",
+   "bytes": 22848
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "ja-b1-day13-s09",
+   "ja": "次の旅行は北海道にします。",
+   "ar": "الرحلة الجاية هخليها هوكايدو",
+   "bytes": 19968
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "ja-b1-day13-s10",
+   "ja": "いい思い出になりました。",
+   "ar": "بقت ذكرى حلوة",
+   "bytes": 18624
+  }
+ ]
+}

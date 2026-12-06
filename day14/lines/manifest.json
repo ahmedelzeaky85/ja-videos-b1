@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 14,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "ja-b1-day14-s01",
+   "ja": "チェックインは三時からです。",
+   "ar": "التشيك إن من الساعة 3",
+   "bytes": 18624
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "ja-b1-day14-s02",
+   "ja": "予約の名前を確認させてください。",
+   "ar": "خليني أتأكد من اسم الحجز",
+   "bytes": 14208
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "ja-b1-day14-s03",
+   "ja": "朝食は七時から九時までです。",
+   "ar": "الفطار من 7 لـ 9",
+   "bytes": 18432
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "ja-b1-day14-s04",
+   "ja": "部屋の鍵をなくしました。",
+   "ar": "ضعت مني مفتاح الأوضة",
+   "bytes": 17664
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "ja-b1-day14-s05",
+   "ja": "お湯が出ません。",
+   "ar": "الميّة السخنة مش نازلة",
+   "bytes": 14208
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "ja-b1-day14-s06",
+   "ja": "タオルをもう一枚お願いします。",
+   "ar": "فوطة كمان لو سمحت",
+   "bytes": 20352
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "ja-b1-day14-s07",
+   "ja": "荷物を預かってもらえますか。",
+   "ar": "ممكن تحفظلي الشنط؟",
+   "bytes": 23808
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "ja-b1-day14-s08",
+   "ja": "チェックアウトは十一時です。",
+   "ar": "الشيك أوت الساعة 11",
+   "bytes": 20928
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "ja-b1-day14-s09",
+   "ja": "静かな部屋にしてください。",
+   "ar": "عايز أوضة هادية",
+   "bytes": 18624
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "ja-b1-day14-s10",
+   "ja": "とても快適に過ごせました。",
+   "ar": "قعدت مرتاح جداً",
+   "bytes": 19008
+  }
+ ]
+}

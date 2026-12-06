@@ -1,0 +1,168 @@
+{
+ "level": "b1",
+ "day": 12,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "ja-b1-day12-s01",
+   "ja": "来月、日本を旅行する予定です。",
+   "ar": "الشهر الجاي ناوي أسافر اليابان",
+   "bytes": 36288
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "ja-b1-day12-s02",
+   "ja": "いいですね。どこへ行きますか。",
+   "ar": "حلو! هتروح فين؟",
+   "bytes": 21888
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "ja-b1-day12-s03",
+   "ja": "東京と京都に行きたいです。",
+   "ar": "عايز أروح طوكيو وكيوتو",
+   "bytes": 32448
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "ja-b1-day12-s04",
+   "ja": "何日ぐらい滞在しますか。",
+   "ar": "هتقعد كام يوم؟",
+   "bytes": 25728
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "ja-b1-day12-s05",
+   "ja": "一週間ぐらいです。",
+   "ar": "حوالي أسبوع",
+   "bytes": 16704
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "ja-b1-day12-s06",
+   "ja": "ホテルはもう予約しましたか。",
+   "ar": "حجزت الفندق؟",
+   "bytes": 24192
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "ja-b1-day12-s07",
+   "ja": "まだです。おすすめはありますか。",
+   "ar": "لسه. عندك ترشيح؟",
+   "bytes": 27072
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "ja-b1-day12-s08",
+   "ja": "駅に近いホテルが便利ですよ。",
+   "ar": "الفندق اللي جنب المحطة مريح",
+   "bytes": 26304
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "ja-b1-day12-s09",
+   "ja": "一泊いくらぐらいですか。",
+   "ar": "الليلة بكام تقريباً؟",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "ja-b1-day12-s10",
+   "ja": "一万円ぐらいだと思います。",
+   "ar": "أعتقد حوالي 10 آلاف ين",
+   "bytes": 20544
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "ja-b1-day12-s11",
+   "ja": "京都では何を見るべきですか。",
+   "ar": "أشوف إيه في كيوتو؟",
+   "bytes": 26688
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "ja-b1-day12-s12",
+   "ja": "古いお寺と庭がきれいです。",
+   "ar": "المعابد القديمة والحدايق حلوة",
+   "bytes": 30144
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "ja-b1-day12-s13",
+   "ja": "電車で移動できますか。",
+   "ar": "أقدر أتحرك بالقطار؟",
+   "bytes": 23424
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "ja-b1-day12-s14",
+   "ja": "できますが、バスのほうが便利な場所もあります。",
+   "ar": "تقدر، بس في أماكن الأتوبيس أسهل",
+   "bytes": 37824
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "ja-b1-day12-s15",
+   "ja": "切符はどこで買えますか。",
+   "ar": "التذاكر أشتريها منين؟",
+   "bytes": 24192
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "ja-b1-day12-s16",
+   "ja": "駅の券売機で買えます。",
+   "ar": "من ماكينة التذاكر في المحطة",
+   "bytes": 22848
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "ja-b1-day12-s17",
+   "ja": "荷物はホテルに預けられますか。",
+   "ar": "أقدر أسيب الشنط في الفندق؟",
+   "bytes": 30144
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "ja-b1-day12-s18",
+   "ja": "たいてい預かってもらえます。",
+   "ar": "غالباً هيحفظوها لك",
+   "bytes": 25728
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "ja-b1-day12-s19",
+   "ja": "とても参考になりました。",
+   "ar": "استفدت كتير",
+   "bytes": 21312
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "ja-b1-day12-s20",
+   "ja": "楽しんできてくださいね。",
+   "ar": "اتمتع برحلتك",
+   "bytes": 16704
+  }
+ ]
+}
