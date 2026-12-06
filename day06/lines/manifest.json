@@ -1,0 +1,168 @@
+{
+ "level": "b1",
+ "day": 6,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "ja-b1-day06-s01",
+   "ja": "はじめまして、アハメドです。",
+   "ar": "أهلاً، أنا أحمد",
+   "bytes": 21888
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "ja-b1-day06-s02",
+   "ja": "はじめまして、佐藤と申します。",
+   "ar": "أهلاً، أنا ساتو",
+   "bytes": 24768
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "ja-b1-day06-s03",
+   "ja": "お会いできてうれしいです。",
+   "ar": "مبسوط إني قابلتك",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "ja-b1-day06-s04",
+   "ja": "こちらこそ。お国はどちらですか。",
+   "ar": "وأنا كمان. إنت من أي بلد؟",
+   "bytes": 28608
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "ja-b1-day06-s05",
+   "ja": "エジプトから来ました。",
+   "ar": "جيت من مصر",
+   "bytes": 17664
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "ja-b1-day06-s06",
+   "ja": "日本語がとてもお上手ですね。",
+   "ar": "يابانيتك حلوة جداً",
+   "bytes": 28032
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "ja-b1-day06-s07",
+   "ja": "いいえ、まだまだです。",
+   "ar": "لأ، لسه بدري",
+   "bytes": 20352
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "ja-b1-day06-s08",
+   "ja": "お仕事は何をされていますか。",
+   "ar": "بتشتغل إيه؟",
+   "bytes": 24384
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "ja-b1-day06-s09",
+   "ja": "ソフトウェアの仕事をしています。",
+   "ar": "بشتغل في السوفتوير",
+   "bytes": 25152
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "ja-b1-day06-s10",
+   "ja": "それは面白そうですね。",
+   "ar": "ده يبان شغل ممتع",
+   "bytes": 19584
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "ja-b1-day06-s11",
+   "ja": "佐藤さんは東京で生まれましたか。",
+   "ar": "إنتي اتولدتي في طوكيو؟",
+   "bytes": 29952
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "ja-b1-day06-s12",
+   "ja": "いいえ、大阪で生まれました。",
+   "ar": "لأ، اتولدت في أوساكا",
+   "bytes": 21888
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "ja-b1-day06-s13",
+   "ja": "大阪は食べ物がおいしいと聞きました。",
+   "ar": "سمعت إن أكل أوساكا لذيذ",
+   "bytes": 33408
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "ja-b1-day06-s14",
+   "ja": "本当においしいですよ。ぜひ来てください。",
+   "ar": "لذيذ فعلاً. لازم تيجي",
+   "bytes": 31104
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "ja-b1-day06-s15",
+   "ja": "ぜひ行きたいです。",
+   "ar": "أكيد عايز أروح",
+   "bytes": 15552
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "ja-b1-day06-s16",
+   "ja": "連絡先を交換しませんか。",
+   "ar": "ما نتبادل أرقامنا؟",
+   "bytes": 25152
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "ja-b1-day06-s17",
+   "ja": "いいですね。どうぞ。",
+   "ar": "فكرة حلوة. اتفضلي",
+   "bytes": 19392
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "ja-b1-day06-s18",
+   "ja": "ありがとうございます。また連絡しますね。",
+   "ar": "شكراً. هكلمك تاني",
+   "bytes": 25728
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "ja-b1-day06-s19",
+   "ja": "待っています。今日はありがとうございました。",
+   "ar": "مستني. شكراً على النهاردة",
+   "bytes": 30144
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "ja-b1-day06-s20",
+   "ja": "こちらこそ。気をつけて帰ってください。",
+   "ar": "وأنا كمان. خد بالك في رجوعك",
+   "bytes": 25344
+  }
+ ]
+}
