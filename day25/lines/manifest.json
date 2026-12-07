@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "ja-b1-day25-s01",
+   "ja": "日本で生活してみてどうですか。",
+   "ar": "الحياة في اليابان إيه رأيك فيها؟",
+   "bytes": 21504
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "ja-b1-day25-s02",
+   "ja": "物価が高いと感じます。",
+   "ar": "حاسس إن الأسعار غالية",
+   "bytes": 20928
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "ja-b1-day25-s03",
+   "ja": "電車は時間に正確です。",
+   "ar": "القطارات مظبوطة في ميعادها",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "ja-b1-day25-s04",
+   "ja": "ごみの分け方が複雑です。",
+   "ar": "فرز الزبالة معقد",
+   "bytes": 19008
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "ja-b1-day25-s05",
+   "ja": "コンビニが便利でよく使います。",
+   "ar": "الكونفينينس مريح وبستخدمه كتير",
+   "bytes": 22848
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "ja-b1-day25-s06",
+   "ja": "近所の人は親切です。",
+   "ar": "الناس اللي حواليا طيبين",
+   "bytes": 23232
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "ja-b1-day25-s07",
+   "ja": "部屋は少し狭いですが、きれいです。",
+   "ar": "الأوضة ضيقة شوية بس نضيفة",
+   "bytes": 24192
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "ja-b1-day25-s08",
+   "ja": "自転車で買い物に行きます。",
+   "ar": "بروح أشتري بالعجلة",
+   "bytes": 21312
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "ja-b1-day25-s09",
+   "ja": "まだ慣れない習慣もあります。",
+   "ar": "لسه في عادات مش متعوّد عليها",
+   "bytes": 19968
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "ja-b1-day25-s10",
+   "ja": "生活はだんだん楽しくなってきました。",
+   "ar": "الحياة بقت أحلى شوية بشوية",
+   "bytes": 23808
+  }
+ ]
+}
