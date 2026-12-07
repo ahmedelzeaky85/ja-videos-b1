@@ -1,0 +1,168 @@
+{
+ "level": "b1",
+ "day": 24,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "ja-b1-day24-s01",
+   "ja": "すみません、この近くに銀行はありますか。",
+   "ar": "لو سمحت، في بنك قريب من هنا؟",
+   "bytes": 38784
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "ja-b1-day24-s02",
+   "ja": "ありますよ。この道をまっすぐ行ってください。",
+   "ar": "أيوه. امشي على طول في الطريق ده",
+   "bytes": 32448
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "ja-b1-day24-s03",
+   "ja": "まっすぐですね。",
+   "ar": "على طول، صح؟",
+   "bytes": 17472
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "ja-b1-day24-s04",
+   "ja": "二つ目の角を左に曲がってください。",
+   "ar": "خد شمال عند تاني ناصية",
+   "bytes": 27648
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "ja-b1-day24-s05",
+   "ja": "左ですね。それからどうしますか。",
+   "ar": "شمال. وبعدين؟",
+   "bytes": 32832
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "ja-b1-day24-s06",
+   "ja": "しばらく行くと、右手に白いビルがあります。",
+   "ar": "لما تمشي شوية هتلاقي عمارة بيضا على يمينك",
+   "bytes": 38784
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "ja-b1-day24-s07",
+   "ja": "白いビルですね。",
+   "ar": "عمارة بيضا، تمام",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "ja-b1-day24-s08",
+   "ja": "銀行はその一階にあります。",
+   "ar": "البنك في الدور الأرضي بتاعها",
+   "bytes": 30528
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "ja-b1-day24-s09",
+   "ja": "歩いてどのくらいですか。",
+   "ar": "مشي بياخد قد إيه؟",
+   "bytes": 22464
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "ja-b1-day24-s10",
+   "ja": "五分ぐらいです。",
+   "ar": "حوالي 5 دقايق",
+   "bytes": 15552
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "ja-b1-day24-s11",
+   "ja": "この地図で合っていますか。",
+   "ar": "الخريطة دي صح؟",
+   "bytes": 21504
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "ja-b1-day24-s12",
+   "ja": "はい、そのとおりです。",
+   "ar": "أيوه، مظبوطة",
+   "bytes": 17088
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "ja-b1-day24-s13",
+   "ja": "ここからタクシーで行ったほうがいいですか。",
+   "ar": "الأحسن أروح بالتاكسي من هنا؟",
+   "bytes": 33984
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "ja-b1-day24-s14",
+   "ja": "いいえ、歩いたほうが速いです。",
+   "ar": "لأ، المشي أسرع",
+   "bytes": 26304
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "ja-b1-day24-s15",
+   "ja": "分かりました。あと、郵便局はどこですか。",
+   "ar": "فهمت. وكمان مكتب البريد فين؟",
+   "bytes": 46464
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "ja-b1-day24-s16",
+   "ja": "銀行の隣にありますよ。",
+   "ar": "جنب البنك",
+   "bytes": 19968
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "ja-b1-day24-s17",
+   "ja": "両方いっぺんに行けますね。",
+   "ar": "يبقى أروح الاتنين مرة واحدة",
+   "bytes": 17472
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "ja-b1-day24-s18",
+   "ja": "はい、とても便利です。",
+   "ar": "أيوه، مريح جداً",
+   "bytes": 19584
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "ja-b1-day24-s19",
+   "ja": "親切に教えてくれてありがとうございます。",
+   "ar": "شكراً إنك شرحتلي بلطف",
+   "bytes": 33024
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "ja-b1-day24-s20",
+   "ja": "どういたしまして。気をつけて。",
+   "ar": "العفو. خد بالك",
+   "bytes": 21504
+  }
+ ]
+}
