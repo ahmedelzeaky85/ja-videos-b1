@@ -1,0 +1,168 @@
+{
+ "level": "b1",
+ "day": 18,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "ja-b1-day18-s01",
+   "ja": "今週の土曜日は空いていますか。",
+   "ar": "السبت الجاي فاضي؟",
+   "bytes": 27072
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "ja-b1-day18-s02",
+   "ja": "午前中は予定がありますが、午後は空いています。",
+   "ar": "الصبح عندي ارتباط، بس بعد الضهر فاضي",
+   "bytes": 36288
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "ja-b1-day18-s03",
+   "ja": "じゃあ、午後はどうですか。",
+   "ar": "طيب بعد الضهر إيه رأيك؟",
+   "bytes": 25152
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "ja-b1-day18-s04",
+   "ja": "大丈夫ですよ。何をしますか。",
+   "ar": "تمام. هنعمل إيه؟",
+   "bytes": 26304
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "ja-b1-day18-s05",
+   "ja": "新しいカフェができたので、行ってみませんか。",
+   "ar": "فتح كافيه جديد، ما نروح نشوفه؟",
+   "bytes": 34752
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "ja-b1-day18-s06",
+   "ja": "いいですね。どんなカフェですか。",
+   "ar": "حلو. الكافيه شكله إيه؟",
+   "bytes": 28992
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "ja-b1-day18-s07",
+   "ja": "静かで、コーヒーがおいしいそうです。",
+   "ar": "هادي وبيقولوا قهوته حلوة",
+   "bytes": 32448
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "ja-b1-day18-s08",
+   "ja": "それは楽しみです。何時ごろにしますか。",
+   "ar": "مستنياها. نعملها الساعة كام؟",
+   "bytes": 31104
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "ja-b1-day18-s09",
+   "ja": "二時にしましょうか。",
+   "ar": "نخليها الساعة 2؟",
+   "bytes": 14784
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "ja-b1-day18-s10",
+   "ja": "二時なら大丈夫です。",
+   "ar": "الساعة 2 تمام",
+   "bytes": 19584
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "ja-b1-day18-s11",
+   "ja": "駅の前に集まりましょう。",
+   "ar": "نتجمع قدام المحطة",
+   "bytes": 23808
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "ja-b1-day18-s12",
+   "ja": "分かりました。もし遅れたら連絡します。",
+   "ar": "تمام. لو اتأخرت هكلمك",
+   "bytes": 30912
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "ja-b1-day18-s13",
+   "ja": "私も遅れるかもしれません。",
+   "ar": "وأنا كمان ممكن أتأخر",
+   "bytes": 23808
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "ja-b1-day18-s14",
+   "ja": "お互い気をつけましょう。",
+   "ar": "خلينا كل واحد يخد باله",
+   "bytes": 17664
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "ja-b1-day18-s15",
+   "ja": "先週の映画はどうでしたか。",
+   "ar": "فيلم الأسبوع اللي فات كان إيه؟",
+   "bytes": 26688
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "ja-b1-day18-s16",
+   "ja": "とてもよかったです。もう一度見たいくらいです。",
+   "ar": "كان حلو جداً. نفسي أشوفه تاني",
+   "bytes": 32448
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "ja-b1-day18-s17",
+   "ja": "じゃあ、今度は一緒に見ましょう。",
+   "ar": "طيب المرة الجاية نشوفه مع بعض",
+   "bytes": 23424
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "ja-b1-day18-s18",
+   "ja": "ぜひ。チケットを取っておきます。",
+   "ar": "أكيد. هحجز التذاكر",
+   "bytes": 24768
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "ja-b1-day18-s19",
+   "ja": "ありがとう。土曜日に会いましょう。",
+   "ar": "شكراً. نتقابل السبت",
+   "bytes": 27648
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "ja-b1-day18-s20",
+   "ja": "楽しみにしています。またね。",
+   "ar": "مستنياها. سلام",
+   "bytes": 22848
+  }
+ ]
+}
