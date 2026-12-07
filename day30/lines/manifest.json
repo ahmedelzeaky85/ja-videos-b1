@@ -1,0 +1,1736 @@
+{
+ "level": "b1",
+ "day": 30,
+ "count": 216,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "ja-b1-day30r-001",
+   "ja": "レベルの大復習を始めます。",
+   "ar": "بنبدأ المراجعة الكبيرة للمستوى",
+   "bytes": 29568
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "ja-b1-day30r-002",
+   "ja": "毎日いちばん大事な文を一緒に復習します。",
+   "ar": "هنراجع مع بعض أهم جمل كل يوم",
+   "bytes": 42048
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "ja-b1-day30r-003",
+   "ja": "1日目: 自己紹介と近況",
+   "ar": "اليوم 1: التعريف بالنفس والأحوال",
+   "bytes": 33984
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "ja-b1-day30r-004",
+   "ja": "私はエジプトから来ました。",
+   "ar": "أنا جيت من مصر",
+   "bytes": 21504
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "ja-b1-day30r-005",
+   "ja": "カイロで生まれました。",
+   "ar": "اتولدت في القاهرة",
+   "bytes": 18432
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "ja-b1-day30r-006",
+   "ja": "今は東京に住んでいます。",
+   "ar": "دلوقتي ساكن في طوكيو",
+   "bytes": 24768
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "ja-b1-day30r-007",
+   "ja": "仕事はソフトウェア開発です。",
+   "ar": "شغلي تطوير برمجيات",
+   "bytes": 25344
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "ja-b1-day30r-008",
+   "ja": "日本語を半年勉強しています。",
+   "ar": "بذاكر ياباني من نص سنة",
+   "bytes": 27648
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "ja-b1-day30r-009",
+   "ja": "まだ上手ではありません。",
+   "ar": "لسه مش شاطر",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "ja-b1-day30r-010",
+   "ja": "毎日少しずつ練習しています。",
+   "ar": "بتمرن كل يوم شوية شوية",
+   "bytes": 33792
+  },
+  {
+   "line": 11,
+   "file": "day30-line011.mp3",
+   "sentence_id": "ja-b1-day30r-011",
+   "ja": "2日目: 天気と季節",
+   "ar": "اليوم 2: الجو والفصول",
+   "bytes": 28032
+  },
+  {
+   "line": 12,
+   "file": "day30-line012.mp3",
+   "sentence_id": "ja-b1-day30r-012",
+   "ja": "今日はいい天気ですね。",
+   "ar": "الجو حلو النهاردة",
+   "bytes": 18432
+  },
+  {
+   "line": 13,
+   "file": "day30-line013.mp3",
+   "sentence_id": "ja-b1-day30r-013",
+   "ja": "明日は雨が降るそうです。",
+   "ar": "بيقولوا بكرة هتمطر",
+   "bytes": 25344
+  },
+  {
+   "line": 14,
+   "file": "day30-line014.mp3",
+   "sentence_id": "ja-b1-day30r-014",
+   "ja": "台風が近づいています。",
+   "ar": "في إعصار قرّب",
+   "bytes": 25152
+  },
+  {
+   "line": 15,
+   "file": "day30-line015.mp3",
+   "sentence_id": "ja-b1-day30r-015",
+   "ja": "夏は湿度が高いです。",
+   "ar": "الصيف الرطوبة عالية",
+   "bytes": 27648
+  },
+  {
+   "line": 16,
+   "file": "day30-line016.mp3",
+   "sentence_id": "ja-b1-day30r-016",
+   "ja": "冬は雪がたくさん降ります。",
+   "ar": "الشتا بينزل تلج كتير",
+   "bytes": 27264
+  },
+  {
+   "line": 17,
+   "file": "day30-line017.mp3",
+   "sentence_id": "ja-b1-day30r-017",
+   "ja": "春が一番好きです。",
+   "ar": "الربيع أكتر فصل بحبه",
+   "bytes": 24768
+  },
+  {
+   "line": 18,
+   "file": "day30-line018.mp3",
+   "sentence_id": "ja-b1-day30r-018",
+   "ja": "今日は風が強いです。",
+   "ar": "الهوا شديد النهاردة",
+   "bytes": 24384
+  },
+  {
+   "line": 19,
+   "file": "day30-line019.mp3",
+   "sentence_id": "ja-b1-day30r-019",
+   "ja": "3日目: 買い物と値段",
+   "ar": "اليوم 3: التسوق والأسعار",
+   "bytes": 29568
+  },
+  {
+   "line": 20,
+   "file": "day30-line020.mp3",
+   "sentence_id": "ja-b1-day30r-020",
+   "ja": "この靴はいくらですか。",
+   "ar": "الجزمة دي بكام؟",
+   "bytes": 21504
+  },
+  {
+   "line": 21,
+   "file": "day30-line021.mp3",
+   "sentence_id": "ja-b1-day30r-021",
+   "ja": "税込みで八千円です。",
+   "ar": "بعد الضريبة 8 آلاف ين",
+   "bytes": 23232
+  },
+  {
+   "line": 22,
+   "file": "day30-line022.mp3",
+   "sentence_id": "ja-b1-day30r-022",
+   "ja": "もう少し安くなりませんか。",
+   "ar": "مش ممكن ترخص شوية؟",
+   "bytes": 22848
+  },
+  {
+   "line": 23,
+   "file": "day30-line023.mp3",
+   "sentence_id": "ja-b1-day30r-023",
+   "ja": "申し訳ありません、決まった値段です。",
+   "ar": "آسف، السعر ثابت",
+   "bytes": 28608
+  },
+  {
+   "line": 24,
+   "file": "day30-line024.mp3",
+   "sentence_id": "ja-b1-day30r-024",
+   "ja": "クレジットカードは使えますか。",
+   "ar": "أقدر أدفع بالكريدت كارد؟",
+   "bytes": 22272
+  },
+  {
+   "line": 25,
+   "file": "day30-line025.mp3",
+   "sentence_id": "ja-b1-day30r-025",
+   "ja": "現金だけです。",
+   "ar": "كاش بس",
+   "bytes": 16512
+  },
+  {
+   "line": 26,
+   "file": "day30-line026.mp3",
+   "sentence_id": "ja-b1-day30r-026",
+   "ja": "試着してもいいですか。",
+   "ar": "ممكن أقيس؟",
+   "bytes": 18432
+  },
+  {
+   "line": 27,
+   "file": "day30-line027.mp3",
+   "sentence_id": "ja-b1-day30r-027",
+   "ja": "4日目: 電車の乗り換え",
+   "ar": "اليوم 4: تغيير القطار",
+   "bytes": 26688
+  },
+  {
+   "line": 28,
+   "file": "day30-line028.mp3",
+   "sentence_id": "ja-b1-day30r-028",
+   "ja": "この電車は新宿に行きますか。",
+   "ar": "القطار ده بيروح شينجوكو؟",
+   "bytes": 28992
+  },
+  {
+   "line": 29,
+   "file": "day30-line029.mp3",
+   "sentence_id": "ja-b1-day30r-029",
+   "ja": "途中で乗り換えが必要です。",
+   "ar": "محتاج تغيير في النص",
+   "bytes": 26304
+  },
+  {
+   "line": 30,
+   "file": "day30-line030.mp3",
+   "sentence_id": "ja-b1-day30r-030",
+   "ja": "次は渋谷です。",
+   "ar": "المحطة اللي جاية شيبويا",
+   "bytes": 17472
+  },
+  {
+   "line": 31,
+   "file": "day30-line031.mp3",
+   "sentence_id": "ja-b1-day30r-031",
+   "ja": "急行に乗ったほうが速いです。",
+   "ar": "القطار السريع أسرع",
+   "bytes": 25728
+  },
+  {
+   "line": 32,
+   "file": "day30-line032.mp3",
+   "sentence_id": "ja-b1-day30r-032",
+   "ja": "何番線から出ますか。",
+   "ar": "بيطلع من رصيف كام؟",
+   "bytes": 19392
+  },
+  {
+   "line": 33,
+   "file": "day30-line033.mp3",
+   "sentence_id": "ja-b1-day30r-033",
+   "ja": "三番線です。",
+   "ar": "من رصيف 3",
+   "bytes": 14592
+  },
+  {
+   "line": 34,
+   "file": "day30-line034.mp3",
+   "sentence_id": "ja-b1-day30r-034",
+   "ja": "この席は空いていますか。",
+   "ar": "الكرسي ده فاضي؟",
+   "bytes": 21312
+  },
+  {
+   "line": 35,
+   "file": "day30-line035.mp3",
+   "sentence_id": "ja-b1-day30r-035",
+   "ja": "5日目: 道案内",
+   "ar": "اليوم 5: الدلالة على الطريق",
+   "bytes": 25344
+  },
+  {
+   "line": 36,
+   "file": "day30-line036.mp3",
+   "sentence_id": "ja-b1-day30r-036",
+   "ja": "駅までどう行けばいいですか。",
+   "ar": "أروح المحطة إزاي؟",
+   "bytes": 24768
+  },
+  {
+   "line": 37,
+   "file": "day30-line037.mp3",
+   "sentence_id": "ja-b1-day30r-037",
+   "ja": "この道をまっすぐ行ってください。",
+   "ar": "امشي على طول في الطريق ده",
+   "bytes": 26112
+  },
+  {
+   "line": 38,
+   "file": "day30-line038.mp3",
+   "sentence_id": "ja-b1-day30r-038",
+   "ja": "二つ目の角を右に曲がってください。",
+   "ar": "خد يمين عند تاني ناصية",
+   "bytes": 27264
+  },
+  {
+   "line": 39,
+   "file": "day30-line039.mp3",
+   "sentence_id": "ja-b1-day30r-039",
+   "ja": "郵便局の隣にあります。",
+   "ar": "جنب مكتب البريد",
+   "bytes": 27648
+  },
+  {
+   "line": 40,
+   "file": "day30-line040.mp3",
+   "sentence_id": "ja-b1-day30r-040",
+   "ja": "歩いて十分かかります。",
+   "ar": "10 دقايق مشي",
+   "bytes": 26688
+  },
+  {
+   "line": 41,
+   "file": "day30-line041.mp3",
+   "sentence_id": "ja-b1-day30r-041",
+   "ja": "ここからは見えません。",
+   "ar": "مش باين من هنا",
+   "bytes": 21888
+  },
+  {
+   "line": 42,
+   "file": "day30-line042.mp3",
+   "sentence_id": "ja-b1-day30r-042",
+   "ja": "大きな交差点を渡ってください。",
+   "ar": "عدّي التقاطع الكبير",
+   "bytes": 28608
+  },
+  {
+   "line": 43,
+   "file": "day30-line043.mp3",
+   "sentence_id": "ja-b1-day30r-043",
+   "ja": "6日目: かいわ",
+   "ar": "اليوم 6: محادثة",
+   "bytes": 19392
+  },
+  {
+   "line": 44,
+   "file": "day30-line044.mp3",
+   "sentence_id": "ja-b1-day30r-044",
+   "ja": "はじめまして、佐藤と申します。",
+   "ar": "أهلاً، أنا ساتو",
+   "bytes": 22848
+  },
+  {
+   "line": 45,
+   "file": "day30-line045.mp3",
+   "sentence_id": "ja-b1-day30r-045",
+   "ja": "エジプトから来ました。",
+   "ar": "جيت من مصر",
+   "bytes": 16704
+  },
+  {
+   "line": 46,
+   "file": "day30-line046.mp3",
+   "sentence_id": "ja-b1-day30r-046",
+   "ja": "7日目: 食事の注文",
+   "ar": "اليوم 7: طلب الأكل",
+   "bytes": 27264
+  },
+  {
+   "line": 47,
+   "file": "day30-line047.mp3",
+   "sentence_id": "ja-b1-day30r-047",
+   "ja": "予約した者ですが。",
+   "ar": "أنا اللي عامل حجز",
+   "bytes": 18048
+  },
+  {
+   "line": 48,
+   "file": "day30-line048.mp3",
+   "sentence_id": "ja-b1-day30r-048",
+   "ja": "四人です。",
+   "ar": "احنا أربعة",
+   "bytes": 11904
+  },
+  {
+   "line": 49,
+   "file": "day30-line049.mp3",
+   "sentence_id": "ja-b1-day30r-049",
+   "ja": "窓側の席をお願いします。",
+   "ar": "عايزين كرسي جنب الشباك",
+   "bytes": 23808
+  },
+  {
+   "line": 50,
+   "file": "day30-line050.mp3",
+   "sentence_id": "ja-b1-day30r-050",
+   "ja": "おすすめの料理は何ですか。",
+   "ar": "إيه الطبق اللي تنصح بيه؟",
+   "bytes": 22272
+  },
+  {
+   "line": 51,
+   "file": "day30-line051.mp3",
+   "sentence_id": "ja-b1-day30r-051",
+   "ja": "アレルギーがあります。",
+   "ar": "عندي حساسية",
+   "bytes": 19968
+  },
+  {
+   "line": 52,
+   "file": "day30-line052.mp3",
+   "sentence_id": "ja-b1-day30r-052",
+   "ja": "辛くしないでください。",
+   "ar": "من غير ما تخليه حار",
+   "bytes": 18432
+  },
+  {
+   "line": 53,
+   "file": "day30-line053.mp3",
+   "sentence_id": "ja-b1-day30r-053",
+   "ja": "お水をもう一杯ください。",
+   "ar": "ميّة كمان لو سمحت",
+   "bytes": 27072
+  },
+  {
+   "line": 54,
+   "file": "day30-line054.mp3",
+   "sentence_id": "ja-b1-day30r-054",
+   "ja": "8日目: 料理と味",
+   "ar": "اليوم 8: الطبخ والطعم",
+   "bytes": 26304
+  },
+  {
+   "line": 55,
+   "file": "day30-line055.mp3",
+   "sentence_id": "ja-b1-day30r-055",
+   "ja": "この料理はどうやって作りますか。",
+   "ar": "الطبق ده بيتعمل إزاي؟",
+   "bytes": 31488
+  },
+  {
+   "line": 56,
+   "file": "day30-line056.mp3",
+   "sentence_id": "ja-b1-day30r-056",
+   "ja": "まず玉ねぎを切ります。",
+   "ar": "الأول نقطع البصل",
+   "bytes": 23808
+  },
+  {
+   "line": 57,
+   "file": "day30-line057.mp3",
+   "sentence_id": "ja-b1-day30r-057",
+   "ja": "それから鍋で煮ます。",
+   "ar": "بعدين نسلقه في الحلة",
+   "bytes": 23232
+  },
+  {
+   "line": 58,
+   "file": "day30-line058.mp3",
+   "sentence_id": "ja-b1-day30r-058",
+   "ja": "塩と胡椒を少し入れます。",
+   "ar": "نضيف ملح وفلفل شوية",
+   "bytes": 28224
+  },
+  {
+   "line": 59,
+   "file": "day30-line059.mp3",
+   "sentence_id": "ja-b1-day30r-059",
+   "ja": "味はどうですか。",
+   "ar": "الطعم إيه رأيك؟",
+   "bytes": 16128
+  },
+  {
+   "line": 60,
+   "file": "day30-line060.mp3",
+   "sentence_id": "ja-b1-day30r-060",
+   "ja": "少し甘いですね。",
+   "ar": "حلو شوية",
+   "bytes": 22272
+  },
+  {
+   "line": 61,
+   "file": "day30-line061.mp3",
+   "sentence_id": "ja-b1-day30r-061",
+   "ja": "もう少し醤油を足しましょう。",
+   "ar": "خلينا نزود صويا شوية",
+   "bytes": 22848
+  },
+  {
+   "line": 62,
+   "file": "day30-line062.mp3",
+   "sentence_id": "ja-b1-day30r-062",
+   "ja": "9日目: 仕事と職場",
+   "ar": "اليوم 9: الشغل ومكان العمل",
+   "bytes": 27648
+  },
+  {
+   "line": 63,
+   "file": "day30-line063.mp3",
+   "sentence_id": "ja-b1-day30r-063",
+   "ja": "会議は十時から始まります。",
+   "ar": "الاجتماع بيبدأ من 10",
+   "bytes": 31488
+  },
+  {
+   "line": 64,
+   "file": "day30-line064.mp3",
+   "sentence_id": "ja-b1-day30r-064",
+   "ja": "資料を送っておきます。",
+   "ar": "هبعتلك الملفات",
+   "bytes": 17664
+  },
+  {
+   "line": 65,
+   "file": "day30-line065.mp3",
+   "sentence_id": "ja-b1-day30r-065",
+   "ja": "今日は残業しなければなりません。",
+   "ar": "النهاردة لازم أشتغل أوفر تايم",
+   "bytes": 28224
+  },
+  {
+   "line": 66,
+   "file": "day30-line066.mp3",
+   "sentence_id": "ja-b1-day30r-066",
+   "ja": "上司に報告しました。",
+   "ar": "بلّغت المدير",
+   "bytes": 19968
+  },
+  {
+   "line": 67,
+   "file": "day30-line067.mp3",
+   "sentence_id": "ja-b1-day30r-067",
+   "ja": "この仕事は私が担当しています。",
+   "ar": "الشغل ده أنا مسؤول عنه",
+   "bytes": 31104
+  },
+  {
+   "line": 68,
+   "file": "day30-line068.mp3",
+   "sentence_id": "ja-b1-day30r-068",
+   "ja": "締め切りは来週の金曜日です。",
+   "ar": "آخر ميعاد الجمعة الجاية",
+   "bytes": 32832
+  },
+  {
+   "line": 69,
+   "file": "day30-line069.mp3",
+   "sentence_id": "ja-b1-day30r-069",
+   "ja": "同僚と協力して進めます。",
+   "ar": "بمشي الشغل بالتعاون مع الزمايل",
+   "bytes": 28608
+  },
+  {
+   "line": 70,
+   "file": "day30-line070.mp3",
+   "sentence_id": "ja-b1-day30r-070",
+   "ja": "10日目: 予定と会議",
+   "ar": "اليوم 10: المواعيد والاجتماعات",
+   "bytes": 29568
+  },
+  {
+   "line": 71,
+   "file": "day30-line071.mp3",
+   "sentence_id": "ja-b1-day30r-071",
+   "ja": "明日の予定を教えてください。",
+   "ar": "قوليلي خطة بكرة",
+   "bytes": 25728
+  },
+  {
+   "line": 72,
+   "file": "day30-line072.mp3",
+   "sentence_id": "ja-b1-day30r-072",
+   "ja": "午前中は空いています。",
+   "ar": "أنا فاضي الصبح",
+   "bytes": 20928
+  },
+  {
+   "line": 73,
+   "file": "day30-line073.mp3",
+   "sentence_id": "ja-b1-day30r-073",
+   "ja": "午後は予定があります。",
+   "ar": "بعد الضهر عندي ارتباط",
+   "bytes": 21312
+  },
+  {
+   "line": 74,
+   "file": "day30-line074.mp3",
+   "sentence_id": "ja-b1-day30r-074",
+   "ja": "会議を来週に変更できますか。",
+   "ar": "ينفع نأجل الاجتماع للأسبوع الجاي؟",
+   "bytes": 30912
+  },
+  {
+   "line": 75,
+   "file": "day30-line075.mp3",
+   "sentence_id": "ja-b1-day30r-075",
+   "ja": "三十分だけ遅れます。",
+   "ar": "هتأخر نص ساعة بس",
+   "bytes": 28032
+  },
+  {
+   "line": 76,
+   "file": "day30-line076.mp3",
+   "sentence_id": "ja-b1-day30r-076",
+   "ja": "予定表を共有しました。",
+   "ar": "شيرت الجدول",
+   "bytes": 24384
+  },
+  {
+   "line": 77,
+   "file": "day30-line077.mp3",
+   "sentence_id": "ja-b1-day30r-077",
+   "ja": "この時間は都合が悪いです。",
+   "ar": "الوقت ده مش مناسب",
+   "bytes": 26112
+  },
+  {
+   "line": 78,
+   "file": "day30-line078.mp3",
+   "sentence_id": "ja-b1-day30r-078",
+   "ja": "11日目: 電話と連絡",
+   "ar": "اليوم 11: التليفون والتواصل",
+   "bytes": 31488
+  },
+  {
+   "line": 79,
+   "file": "day30-line079.mp3",
+   "sentence_id": "ja-b1-day30r-079",
+   "ja": "お忙しいところすみません。",
+   "ar": "آسف إني بزعجك",
+   "bytes": 22272
+  },
+  {
+   "line": 80,
+   "file": "day30-line080.mp3",
+   "sentence_id": "ja-b1-day30r-080",
+   "ja": "田中さんはいらっしゃいますか。",
+   "ar": "الأستاذ تاناكا موجود؟",
+   "bytes": 21888
+  },
+  {
+   "line": 81,
+   "file": "day30-line081.mp3",
+   "sentence_id": "ja-b1-day30r-081",
+   "ja": "あいにく席を外しています。",
+   "ar": "للأسف مش موجود دلوقتي",
+   "bytes": 24768
+  },
+  {
+   "line": 82,
+   "file": "day30-line082.mp3",
+   "sentence_id": "ja-b1-day30r-082",
+   "ja": "伝言をお願いできますか。",
+   "ar": "ممكن تبلّغه رسالة؟",
+   "bytes": 21504
+  },
+  {
+   "line": 83,
+   "file": "day30-line083.mp3",
+   "sentence_id": "ja-b1-day30r-083",
+   "ja": "折り返し電話させます。",
+   "ar": "هخليه يعاود يتصل",
+   "bytes": 19392
+  },
+  {
+   "line": 84,
+   "file": "day30-line084.mp3",
+   "sentence_id": "ja-b1-day30r-084",
+   "ja": "声が遠いですが。",
+   "ar": "صوتك بعيد شوية",
+   "bytes": 20544
+  },
+  {
+   "line": 85,
+   "file": "day30-line085.mp3",
+   "sentence_id": "ja-b1-day30r-085",
+   "ja": "電波が悪いようです。",
+   "ar": "يبدو الشبكة وحشة",
+   "bytes": 19392
+  },
+  {
+   "line": 86,
+   "file": "day30-line086.mp3",
+   "sentence_id": "ja-b1-day30r-086",
+   "ja": "12日目: かいわ",
+   "ar": "اليوم 12: محادثة",
+   "bytes": 23232
+  },
+  {
+   "line": 87,
+   "file": "day30-line087.mp3",
+   "sentence_id": "ja-b1-day30r-087",
+   "ja": "いいですね。どこへ行きますか。",
+   "ar": "حلو! هتروح فين؟",
+   "bytes": 28992
+  },
+  {
+   "line": 88,
+   "file": "day30-line088.mp3",
+   "sentence_id": "ja-b1-day30r-088",
+   "ja": "一週間ぐらいです。",
+   "ar": "حوالي أسبوع",
+   "bytes": 16128
+  },
+  {
+   "line": 89,
+   "file": "day30-line089.mp3",
+   "sentence_id": "ja-b1-day30r-089",
+   "ja": "13日目: 旅行と観光",
+   "ar": "اليوم 13: السفر والتنزه",
+   "bytes": 33984
+  },
+  {
+   "line": 90,
+   "file": "day30-line090.mp3",
+   "sentence_id": "ja-b1-day30r-090",
+   "ja": "週末に京都へ行くつもりです。",
+   "ar": "ناوي أروح كيوتو في الويك إند",
+   "bytes": 27648
+  },
+  {
+   "line": 91,
+   "file": "day30-line091.mp3",
+   "sentence_id": "ja-b1-day30r-091",
+   "ja": "新幹線の切符を買いました。",
+   "ar": "اشتريت تذكرة الشينكانسن",
+   "bytes": 31104
+  },
+  {
+   "line": 92,
+   "file": "day30-line092.mp3",
+   "sentence_id": "ja-b1-day30r-092",
+   "ja": "このお寺は有名です。",
+   "ar": "المعبد ده مشهور",
+   "bytes": 23808
+  },
+  {
+   "line": 93,
+   "file": "day30-line093.mp3",
+   "sentence_id": "ja-b1-day30r-093",
+   "ja": "写真を撮ってもいいですか。",
+   "ar": "ممكن أصور؟",
+   "bytes": 19968
+  },
+  {
+   "line": 94,
+   "file": "day30-line094.mp3",
+   "sentence_id": "ja-b1-day30r-094",
+   "ja": "人が多くて混んでいます。",
+   "ar": "الناس كتير والزحمة شديدة",
+   "bytes": 22848
+  },
+  {
+   "line": 95,
+   "file": "day30-line095.mp3",
+   "sentence_id": "ja-b1-day30r-095",
+   "ja": "お土産を買いたいです。",
+   "ar": "عايز أشتري هدايا",
+   "bytes": 21312
+  },
+  {
+   "line": 96,
+   "file": "day30-line096.mp3",
+   "sentence_id": "ja-b1-day30r-096",
+   "ja": "ここは静かで落ち着きます。",
+   "ar": "المكان هنا هادي وبيريّح",
+   "bytes": 26688
+  },
+  {
+   "line": 97,
+   "file": "day30-line097.mp3",
+   "sentence_id": "ja-b1-day30r-097",
+   "ja": "14日目: ホテルと宿",
+   "ar": "اليوم 14: الفندق والإقامة",
+   "bytes": 25344
+  },
+  {
+   "line": 98,
+   "file": "day30-line098.mp3",
+   "sentence_id": "ja-b1-day30r-098",
+   "ja": "チェックインは三時からです。",
+   "ar": "التشيك إن من الساعة 3",
+   "bytes": 23232
+  },
+  {
+   "line": 99,
+   "file": "day30-line099.mp3",
+   "sentence_id": "ja-b1-day30r-099",
+   "ja": "予約の名前を確認させてください。",
+   "ar": "خليني أتأكد من اسم الحجز",
+   "bytes": 30528
+  },
+  {
+   "line": 100,
+   "file": "day30-line100.mp3",
+   "sentence_id": "ja-b1-day30r-100",
+   "ja": "朝食は七時から九時までです。",
+   "ar": "الفطار من 7 لـ 9",
+   "bytes": 28224
+  },
+  {
+   "line": 101,
+   "file": "day30-line101.mp3",
+   "sentence_id": "ja-b1-day30r-101",
+   "ja": "部屋の鍵をなくしました。",
+   "ar": "ضعت مني مفتاح الأوضة",
+   "bytes": 27072
+  },
+  {
+   "line": 102,
+   "file": "day30-line102.mp3",
+   "sentence_id": "ja-b1-day30r-102",
+   "ja": "お湯が出ません。",
+   "ar": "الميّة السخنة مش نازلة",
+   "bytes": 15744
+  },
+  {
+   "line": 103,
+   "file": "day30-line103.mp3",
+   "sentence_id": "ja-b1-day30r-103",
+   "ja": "タオルをもう一枚お願いします。",
+   "ar": "فوطة كمان لو سمحت",
+   "bytes": 29568
+  },
+  {
+   "line": 104,
+   "file": "day30-line104.mp3",
+   "sentence_id": "ja-b1-day30r-104",
+   "ja": "荷物を預かってもらえますか。",
+   "ar": "ممكن تحفظلي الشنط؟",
+   "bytes": 22464
+  },
+  {
+   "line": 105,
+   "file": "day30-line105.mp3",
+   "sentence_id": "ja-b1-day30r-105",
+   "ja": "15日目: 体調と病院",
+   "ar": "اليوم 15: الحالة الصحية والمستشفى",
+   "bytes": 33792
+  },
+  {
+   "line": 106,
+   "file": "day30-line106.mp3",
+   "sentence_id": "ja-b1-day30r-106",
+   "ja": "どうしましたか。",
+   "ar": "إيه اللي حصل؟",
+   "bytes": 12672
+  },
+  {
+   "line": 107,
+   "file": "day30-line107.mp3",
+   "sentence_id": "ja-b1-day30r-107",
+   "ja": "頭が痛くて熱もあります。",
+   "ar": "عندي صداع وكمان حرارة",
+   "bytes": 27264
+  },
+  {
+   "line": 108,
+   "file": "day30-line108.mp3",
+   "sentence_id": "ja-b1-day30r-108",
+   "ja": "いつからですか。",
+   "ar": "من إمتى؟",
+   "bytes": 14592
+  },
+  {
+   "line": 109,
+   "file": "day30-line109.mp3",
+   "sentence_id": "ja-b1-day30r-109",
+   "ja": "昨日の夜からです。",
+   "ar": "من امبارح بالليل",
+   "bytes": 19008
+  },
+  {
+   "line": 110,
+   "file": "day30-line110.mp3",
+   "sentence_id": "ja-b1-day30r-110",
+   "ja": "薬を飲んでゆっくり休んでください。",
+   "ar": "خد الدوا وارتاح كويس",
+   "bytes": 31104
+  },
+  {
+   "line": 111,
+   "file": "day30-line111.mp3",
+   "sentence_id": "ja-b1-day30r-111",
+   "ja": "保険証を持っていますか。",
+   "ar": "معاك كارت التأمين؟",
+   "bytes": 26304
+  },
+  {
+   "line": 112,
+   "file": "day30-line112.mp3",
+   "sentence_id": "ja-b1-day30r-112",
+   "ja": "診察は午後からです。",
+   "ar": "الكشف بعد الضهر",
+   "bytes": 23232
+  },
+  {
+   "line": 113,
+   "file": "day30-line113.mp3",
+   "sentence_id": "ja-b1-day30r-113",
+   "ja": "16日目: 趣味と週末",
+   "ar": "اليوم 16: الهوايات والويك إند",
+   "bytes": 33984
+  },
+  {
+   "line": 114,
+   "file": "day30-line114.mp3",
+   "sentence_id": "ja-b1-day30r-114",
+   "ja": "週末は何をしていますか。",
+   "ar": "بتعمل إيه في الويك إند؟",
+   "bytes": 28032
+  },
+  {
+   "line": 115,
+   "file": "day30-line115.mp3",
+   "sentence_id": "ja-b1-day30r-115",
+   "ja": "たいてい家で音楽を聴いています。",
+   "ar": "غالباً بسمع موسيقى في البيت",
+   "bytes": 33408
+  },
+  {
+   "line": 116,
+   "file": "day30-line116.mp3",
+   "sentence_id": "ja-b1-day30r-116",
+   "ja": "たまに山に登ります。",
+   "ar": "ساعات بطلع الجبل",
+   "bytes": 20352
+  },
+  {
+   "line": 117,
+   "file": "day30-line117.mp3",
+   "sentence_id": "ja-b1-day30r-117",
+   "ja": "映画を見に行くこともあります。",
+   "ar": "ساعات بروح أشوف فيلم",
+   "bytes": 25728
+  },
+  {
+   "line": 118,
+   "file": "day30-line118.mp3",
+   "sentence_id": "ja-b1-day30r-118",
+   "ja": "最近ギターを始めました。",
+   "ar": "بدأت جيتار قريب",
+   "bytes": 24768
+  },
+  {
+   "line": 119,
+   "file": "day30-line119.mp3",
+   "sentence_id": "ja-b1-day30r-119",
+   "ja": "趣味は人それぞれですね。",
+   "ar": "الهوايات بتختلف من واحد لواحد",
+   "bytes": 24192
+  },
+  {
+   "line": 120,
+   "file": "day30-line120.mp3",
+   "sentence_id": "ja-b1-day30r-120",
+   "ja": "一緒に写真を撮りに行きませんか。",
+   "ar": "ما نروح نصور مع بعض؟",
+   "bytes": 29184
+  },
+  {
+   "line": 121,
+   "file": "day30-line121.mp3",
+   "sentence_id": "ja-b1-day30r-121",
+   "ja": "17日目: 家族と友達",
+   "ar": "اليوم 17: العيلة وأصحابي",
+   "bytes": 37632
+  },
+  {
+   "line": 122,
+   "file": "day30-line122.mp3",
+   "sentence_id": "ja-b1-day30r-122",
+   "ja": "家族は何人ですか。",
+   "ar": "عيلتكم كام نفر؟",
+   "bytes": 20544
+  },
+  {
+   "line": 123,
+   "file": "day30-line123.mp3",
+   "sentence_id": "ja-b1-day30r-123",
+   "ja": "両親と妹が一人います。",
+   "ar": "أب وأم وأخت صغيرة",
+   "bytes": 28992
+  },
+  {
+   "line": 124,
+   "file": "day30-line124.mp3",
+   "sentence_id": "ja-b1-day30r-124",
+   "ja": "家族はエジプトに住んでいます。",
+   "ar": "عيلتي ساكنة في مصر",
+   "bytes": 24384
+  },
+  {
+   "line": 125,
+   "file": "day30-line125.mp3",
+   "sentence_id": "ja-b1-day30r-125",
+   "ja": "友達とよく一緒に食事をします。",
+   "ar": "كتير باكل مع أصحابي",
+   "bytes": 27072
+  },
+  {
+   "line": 126,
+   "file": "day30-line126.mp3",
+   "sentence_id": "ja-b1-day30r-126",
+   "ja": "兄は医者です。",
+   "ar": "أخويا الكبير دكتور",
+   "bytes": 17088
+  },
+  {
+   "line": 127,
+   "file": "day30-line127.mp3",
+   "sentence_id": "ja-b1-day30r-127",
+   "ja": "祖母は元気で、毎日散歩しています。",
+   "ar": "جدتي كويسة وبتتمشى كل يوم",
+   "bytes": 33408
+  },
+  {
+   "line": 128,
+   "file": "day30-line128.mp3",
+   "sentence_id": "ja-b1-day30r-128",
+   "ja": "友達を家に招待しました。",
+   "ar": "عزمت أصحابي في البيت",
+   "bytes": 27648
+  },
+  {
+   "line": 129,
+   "file": "day30-line129.mp3",
+   "sentence_id": "ja-b1-day30r-129",
+   "ja": "18日目: かいわ",
+   "ar": "اليوم 18: محادثة",
+   "bytes": 25344
+  },
+  {
+   "line": 130,
+   "file": "day30-line130.mp3",
+   "sentence_id": "ja-b1-day30r-130",
+   "ja": "午前中は予定がありますが、午後は空いています。",
+   "ar": "الصبح عندي ارتباط، بس بعد الضهر فاضي",
+   "bytes": 38592
+  },
+  {
+   "line": 131,
+   "file": "day30-line131.mp3",
+   "sentence_id": "ja-b1-day30r-131",
+   "ja": "新しいカフェができたので、行ってみませんか。",
+   "ar": "فتح كافيه جديد، ما نروح نشوفه؟",
+   "bytes": 35328
+  },
+  {
+   "line": 132,
+   "file": "day30-line132.mp3",
+   "sentence_id": "ja-b1-day30r-132",
+   "ja": "19日目: 学校と勉強",
+   "ar": "اليوم 19: الدراسة والمذاكرة",
+   "bytes": 33792
+  },
+  {
+   "line": 133,
+   "file": "day30-line133.mp3",
+   "sentence_id": "ja-b1-day30r-133",
+   "ja": "大学で何を勉強しましたか。",
+   "ar": "درست إيه في الجامعة؟",
+   "bytes": 28224
+  },
+  {
+   "line": 134,
+   "file": "day30-line134.mp3",
+   "sentence_id": "ja-b1-day30r-134",
+   "ja": "工学を専攻しました。",
+   "ar": "تخصصت هندسة",
+   "bytes": 19968
+  },
+  {
+   "line": 135,
+   "file": "day30-line135.mp3",
+   "sentence_id": "ja-b1-day30r-135",
+   "ja": "卒業して五年になります。",
+   "ar": "بقالي 5 سنين متخرج",
+   "bytes": 25728
+  },
+  {
+   "line": 136,
+   "file": "day30-line136.mp3",
+   "sentence_id": "ja-b1-day30r-136",
+   "ja": "最近オンラインで授業を受けています。",
+   "ar": "قريب باخد دروس أونلاين",
+   "bytes": 33408
+  },
+  {
+   "line": 137,
+   "file": "day30-line137.mp3",
+   "sentence_id": "ja-b1-day30r-137",
+   "ja": "この文法がまだよく分かりません。",
+   "ar": "القاعدة دي لسه مش فاهمها كويس",
+   "bytes": 32832
+  },
+  {
+   "line": 138,
+   "file": "day30-line138.mp3",
+   "sentence_id": "ja-b1-day30r-138",
+   "ja": "宿題はもう終わりましたか。",
+   "ar": "خلصت الواجب؟",
+   "bytes": 27264
+  },
+  {
+   "line": 139,
+   "file": "day30-line139.mp3",
+   "sentence_id": "ja-b1-day30r-139",
+   "ja": "もう一度説明してもらえますか。",
+   "ar": "ممكن تشرح تاني؟",
+   "bytes": 29184
+  },
+  {
+   "line": 140,
+   "file": "day30-line140.mp3",
+   "sentence_id": "ja-b1-day30r-140",
+   "ja": "20日目: 意見と理由",
+   "ar": "اليوم 20: الرأي والسبب",
+   "bytes": 28608
+  },
+  {
+   "line": 141,
+   "file": "day30-line141.mp3",
+   "sentence_id": "ja-b1-day30r-141",
+   "ja": "私はそうは思いません。",
+   "ar": "أنا مش شايف كده",
+   "bytes": 25344
+  },
+  {
+   "line": 142,
+   "file": "day30-line142.mp3",
+   "sentence_id": "ja-b1-day30r-142",
+   "ja": "なぜそう思うのですか。",
+   "ar": "ليه شايف كده؟",
+   "bytes": 22272
+  },
+  {
+   "line": 143,
+   "file": "day30-line143.mp3",
+   "sentence_id": "ja-b1-day30r-143",
+   "ja": "安いだけでなく、便利だからです。",
+   "ar": "لأنه رخيص وكمان مريح",
+   "bytes": 28992
+  },
+  {
+   "line": 144,
+   "file": "day30-line144.mp3",
+   "sentence_id": "ja-b1-day30r-144",
+   "ja": "人によって考えが違います。",
+   "ar": "كل واحد ليه رأي",
+   "bytes": 27072
+  },
+  {
+   "line": 145,
+   "file": "day30-line145.mp3",
+   "sentence_id": "ja-b1-day30r-145",
+   "ja": "その意見に賛成です。",
+   "ar": "أنا مع الرأي ده",
+   "bytes": 23808
+  },
+  {
+   "line": 146,
+   "file": "day30-line146.mp3",
+   "sentence_id": "ja-b1-day30r-146",
+   "ja": "もう少し考える時間が必要です。",
+   "ar": "محتاج وقت أفكر شوية",
+   "bytes": 30528
+  },
+  {
+   "line": 147,
+   "file": "day30-line147.mp3",
+   "sentence_id": "ja-b1-day30r-147",
+   "ja": "確かにその通りですが、問題もあります。",
+   "ar": "فعلاً كلامك صح، بس في مشكلة كمان",
+   "bytes": 32064
+  },
+  {
+   "line": 148,
+   "file": "day30-line148.mp3",
+   "sentence_id": "ja-b1-day30r-148",
+   "ja": "21日目: 依頼と断り方",
+   "ar": "اليوم 21: الطلب والرفض",
+   "bytes": 35712
+  },
+  {
+   "line": 149,
+   "file": "day30-line149.mp3",
+   "sentence_id": "ja-b1-day30r-149",
+   "ja": "ちょっとお願いがあるんですが。",
+   "ar": "عندي طلب صغير",
+   "bytes": 24384
+  },
+  {
+   "line": 150,
+   "file": "day30-line150.mp3",
+   "sentence_id": "ja-b1-day30r-150",
+   "ja": "この書類を翻訳してもらえますか。",
+   "ar": "ممكن تترجم الورق ده؟",
+   "bytes": 28224
+  },
+  {
+   "line": 151,
+   "file": "day30-line151.mp3",
+   "sentence_id": "ja-b1-day30r-151",
+   "ja": "金曜日までにできますか。",
+   "ar": "تقدر تخلصه قبل الجمعة؟",
+   "bytes": 23232
+  },
+  {
+   "line": 152,
+   "file": "day30-line152.mp3",
+   "sentence_id": "ja-b1-day30r-152",
+   "ja": "今日はちょっと難しいです。",
+   "ar": "النهاردة صعب شوية",
+   "bytes": 20544
+  },
+  {
+   "line": 153,
+   "file": "day30-line153.mp3",
+   "sentence_id": "ja-b1-day30r-153",
+   "ja": "代わりに明日でもいいですか。",
+   "ar": "ينفع بكرة بدلها؟",
+   "bytes": 25152
+  },
+  {
+   "line": 154,
+   "file": "day30-line154.mp3",
+   "sentence_id": "ja-b1-day30r-154",
+   "ja": "申し訳ないですが、できません。",
+   "ar": "آسف، مش هقدر",
+   "bytes": 25152
+  },
+  {
+   "line": 155,
+   "file": "day30-line155.mp3",
+   "sentence_id": "ja-b1-day30r-155",
+   "ja": "せっかくですが、遠慮します。",
+   "ar": "شكراً على العرض، بس هعتذر",
+   "bytes": 23232
+  },
+  {
+   "line": 156,
+   "file": "day30-line156.mp3",
+   "sentence_id": "ja-b1-day30r-156",
+   "ja": "22日目: 誘いと提案",
+   "ar": "اليوم 22: الدعوة والاقتراح",
+   "bytes": 30912
+  },
+  {
+   "line": 157,
+   "file": "day30-line157.mp3",
+   "sentence_id": "ja-b1-day30r-157",
+   "ja": "週末に一緒に映画を見ませんか。",
+   "ar": "ما نشوف فيلم مع بعض الويك إند؟",
+   "bytes": 33024
+  },
+  {
+   "line": 158,
+   "file": "day30-line158.mp3",
+   "sentence_id": "ja-b1-day30r-158",
+   "ja": "それはいいアイデアですね。",
+   "ar": "دي فكرة حلوة",
+   "bytes": 21888
+  },
+  {
+   "line": 159,
+   "file": "day30-line159.mp3",
+   "sentence_id": "ja-b1-day30r-159",
+   "ja": "時間と場所を決めましょう。",
+   "ar": "خلينا نحدد الوقت والمكان",
+   "bytes": 22464
+  },
+  {
+   "line": 160,
+   "file": "day30-line160.mp3",
+   "sentence_id": "ja-b1-day30r-160",
+   "ja": "混んでいるので早めに行きましょう。",
+   "ar": "الزحمة كتير فخلينا نروح بدري",
+   "bytes": 27648
+  },
+  {
+   "line": 161,
+   "file": "day30-line161.mp3",
+   "sentence_id": "ja-b1-day30r-161",
+   "ja": "何か予定がありますか。",
+   "ar": "عندك حاجة مرتبة؟",
+   "bytes": 21888
+  },
+  {
+   "line": 162,
+   "file": "day30-line162.mp3",
+   "sentence_id": "ja-b1-day30r-162",
+   "ja": "残念ですが、その日は予定があります。",
+   "ar": "للأسف اليوم ده عندي ارتباط",
+   "bytes": 30912
+  },
+  {
+   "line": 163,
+   "file": "day30-line163.mp3",
+   "sentence_id": "ja-b1-day30r-163",
+   "ja": "別の日はどうですか。",
+   "ar": "يوم تاني إيه رأيك؟",
+   "bytes": 19008
+  },
+  {
+   "line": 164,
+   "file": "day30-line164.mp3",
+   "sentence_id": "ja-b1-day30r-164",
+   "ja": "23日目: 経験と変化",
+   "ar": "اليوم 23: الخبرة والتغيير",
+   "bytes": 32064
+  },
+  {
+   "line": 165,
+   "file": "day30-line165.mp3",
+   "sentence_id": "ja-b1-day30r-165",
+   "ja": "日本に来たとき、少し不安でした。",
+   "ar": "لما جيت اليابان كنت قلقان شوية",
+   "bytes": 31488
+  },
+  {
+   "line": 166,
+   "file": "day30-line166.mp3",
+   "sentence_id": "ja-b1-day30r-166",
+   "ja": "最初は言葉が分かりませんでした。",
+   "ar": "في الأول مكنتش فاهم الكلام",
+   "bytes": 30144
+  },
+  {
+   "line": 167,
+   "file": "day30-line167.mp3",
+   "sentence_id": "ja-b1-day30r-167",
+   "ja": "半年たって、生活に慣れました。",
+   "ar": "بعد نص سنة اتعودت على الحياة",
+   "bytes": 31488
+  },
+  {
+   "line": 168,
+   "file": "day30-line168.mp3",
+   "sentence_id": "ja-b1-day30r-168",
+   "ja": "日本語が少しずつ上手になりました。",
+   "ar": "يابانيتي بتحسن شوية شوية",
+   "bytes": 35904
+  },
+  {
+   "line": 169,
+   "file": "day30-line169.mp3",
+   "sentence_id": "ja-b1-day30r-169",
+   "ja": "前より自信がつきました。",
+   "ar": "بقيت واثق في نفسي أكتر من الأول",
+   "bytes": 25344
+  },
+  {
+   "line": 170,
+   "file": "day30-line170.mp3",
+   "sentence_id": "ja-b1-day30r-170",
+   "ja": "仕事のやり方が変わりました。",
+   "ar": "طريقة شغلي اتغيرت",
+   "bytes": 22848
+  },
+  {
+   "line": 171,
+   "file": "day30-line171.mp3",
+   "sentence_id": "ja-b1-day30r-171",
+   "ja": "経験から多くを学びました。",
+   "ar": "اتعلمت كتير من التجربة",
+   "bytes": 27072
+  },
+  {
+   "line": 172,
+   "file": "day30-line172.mp3",
+   "sentence_id": "ja-b1-day30r-172",
+   "ja": "24日目: かいわ",
+   "ar": "اليوم 24: محادثة",
+   "bytes": 24768
+  },
+  {
+   "line": 173,
+   "file": "day30-line173.mp3",
+   "sentence_id": "ja-b1-day30r-173",
+   "ja": "ありますよ。この道をまっすぐ行ってください。",
+   "ar": "أيوه. امشي على طول في الطريق ده",
+   "bytes": 34944
+  },
+  {
+   "line": 174,
+   "file": "day30-line174.mp3",
+   "sentence_id": "ja-b1-day30r-174",
+   "ja": "左ですね。それからどうしますか。",
+   "ar": "شمال. وبعدين؟",
+   "bytes": 25152
+  },
+  {
+   "line": 175,
+   "file": "day30-line175.mp3",
+   "sentence_id": "ja-b1-day30r-175",
+   "ja": "25日目: 日本での生活",
+   "ar": "اليوم 25: الحياة في اليابان",
+   "bytes": 33408
+  },
+  {
+   "line": 176,
+   "file": "day30-line176.mp3",
+   "sentence_id": "ja-b1-day30r-176",
+   "ja": "日本で生活してみてどうですか。",
+   "ar": "الحياة في اليابان إيه رأيك فيها؟",
+   "bytes": 31872
+  },
+  {
+   "line": 177,
+   "file": "day30-line177.mp3",
+   "sentence_id": "ja-b1-day30r-177",
+   "ja": "物価が高いと感じます。",
+   "ar": "حاسس إن الأسعار غالية",
+   "bytes": 21312
+  },
+  {
+   "line": 178,
+   "file": "day30-line178.mp3",
+   "sentence_id": "ja-b1-day30r-178",
+   "ja": "電車は時間に正確です。",
+   "ar": "القطارات مظبوطة في ميعادها",
+   "bytes": 24768
+  },
+  {
+   "line": 179,
+   "file": "day30-line179.mp3",
+   "sentence_id": "ja-b1-day30r-179",
+   "ja": "ごみの分け方が複雑です。",
+   "ar": "فرز الزبالة معقد",
+   "bytes": 30144
+  },
+  {
+   "line": 180,
+   "file": "day30-line180.mp3",
+   "sentence_id": "ja-b1-day30r-180",
+   "ja": "コンビニが便利でよく使います。",
+   "ar": "الكونفينينس مريح وبستخدمه كتير",
+   "bytes": 27264
+  },
+  {
+   "line": 181,
+   "file": "day30-line181.mp3",
+   "sentence_id": "ja-b1-day30r-181",
+   "ja": "近所の人は親切です。",
+   "ar": "الناس اللي حواليا طيبين",
+   "bytes": 29184
+  },
+  {
+   "line": 182,
+   "file": "day30-line182.mp3",
+   "sentence_id": "ja-b1-day30r-182",
+   "ja": "部屋は少し狭いですが、きれいです。",
+   "ar": "الأوضة ضيقة شوية بس نضيفة",
+   "bytes": 28992
+  },
+  {
+   "line": 183,
+   "file": "day30-line183.mp3",
+   "sentence_id": "ja-b1-day30r-183",
+   "ja": "26日目: 文化と習慣",
+   "ar": "اليوم 26: الثقافة والعادات",
+   "bytes": 33984
+  },
+  {
+   "line": 184,
+   "file": "day30-line184.mp3",
+   "sentence_id": "ja-b1-day30r-184",
+   "ja": "日本では靴を脱いで部屋に入ります。",
+   "ar": "في اليابان بتقلع الجزمة قبل ما تدخل",
+   "bytes": 34752
+  },
+  {
+   "line": 185,
+   "file": "day30-line185.mp3",
+   "sentence_id": "ja-b1-day30r-185",
+   "ja": "お辞儀は大切な習慣です。",
+   "ar": "الانحناء عادة مهمة",
+   "bytes": 26304
+  },
+  {
+   "line": 186,
+   "file": "day30-line186.mp3",
+   "sentence_id": "ja-b1-day30r-186",
+   "ja": "食事の前に「いただきます」と言います。",
+   "ar": "قبل الأكل بتقول «إيتاداكيماس»",
+   "bytes": 33792
+  },
+  {
+   "line": 187,
+   "file": "day30-line187.mp3",
+   "sentence_id": "ja-b1-day30r-187",
+   "ja": "お祭りは地域によって違います。",
+   "ar": "المهرجانات بتختلف من منطقة لمنطقة",
+   "bytes": 32064
+  },
+  {
+   "line": 188,
+   "file": "day30-line188.mp3",
+   "sentence_id": "ja-b1-day30r-188",
+   "ja": "神社でお願いをします。",
+   "ar": "بتدعي في المعبد",
+   "bytes": 24384
+  },
+  {
+   "line": 189,
+   "file": "day30-line189.mp3",
+   "sentence_id": "ja-b1-day30r-189",
+   "ja": "年上の人には敬語を使います。",
+   "ar": "بتستخدم أسلوب مؤدب مع الكبار",
+   "bytes": 30528
+  },
+  {
+   "line": 190,
+   "file": "day30-line190.mp3",
+   "sentence_id": "ja-b1-day30r-190",
+   "ja": "時間を守ることをとても大切にします。",
+   "ar": "الالتزام بالوقت مهم جداً عندهم",
+   "bytes": 30912
+  },
+  {
+   "line": 191,
+   "file": "day30-line191.mp3",
+   "sentence_id": "ja-b1-day30r-191",
+   "ja": "27日目: ニュースと社会",
+   "ar": "اليوم 27: الأخبار والمجتمع",
+   "bytes": 37824
+  },
+  {
+   "line": 192,
+   "file": "day30-line192.mp3",
+   "sentence_id": "ja-b1-day30r-192",
+   "ja": "最近のニュースを見ましたか。",
+   "ar": "شوفت الأخبار الأخيرة؟",
+   "bytes": 23424
+  },
+  {
+   "line": 193,
+   "file": "day30-line193.mp3",
+   "sentence_id": "ja-b1-day30r-193",
+   "ja": "ニュースで地震のことを知りました。",
+   "ar": "عرفت بالزلزال من الأخبار",
+   "bytes": 27072
+  },
+  {
+   "line": 194,
+   "file": "day30-line194.mp3",
+   "sentence_id": "ja-b1-day30r-194",
+   "ja": "物の値段が上がっています。",
+   "ar": "الأسعار بتغلى",
+   "bytes": 25152
+  },
+  {
+   "line": 195,
+   "file": "day30-line195.mp3",
+   "sentence_id": "ja-b1-day30r-195",
+   "ja": "社会の問題について話しました。",
+   "ar": "اتكلمنا عن مشاكل المجتمع",
+   "bytes": 30528
+  },
+  {
+   "line": 196,
+   "file": "day30-line196.mp3",
+   "sentence_id": "ja-b1-day30r-196",
+   "ja": "政府は対策を考えています。",
+   "ar": "الحكومة بتفكر في حلول",
+   "bytes": 26688
+  },
+  {
+   "line": 197,
+   "file": "day30-line197.mp3",
+   "sentence_id": "ja-b1-day30r-197",
+   "ja": "多くの人が環境を心配しています。",
+   "ar": "ناس كتير قلقانة على البيئة",
+   "bytes": 39168
+  },
+  {
+   "line": 198,
+   "file": "day30-line198.mp3",
+   "sentence_id": "ja-b1-day30r-198",
+   "ja": "若い人の意見も大切です。",
+   "ar": "رأي الشباب مهم كمان",
+   "bytes": 26688
+  },
+  {
+   "line": 199,
+   "file": "day30-line199.mp3",
+   "sentence_id": "ja-b1-day30r-199",
+   "ja": "28日目: 将来の夢",
+   "ar": "اليوم 28: أحلام المستقبل",
+   "bytes": 32448
+  },
+  {
+   "line": 200,
+   "file": "day30-line200.mp3",
+   "sentence_id": "ja-b1-day30r-200",
+   "ja": "将来は何をしたいですか。",
+   "ar": "عايز تعمل إيه في المستقبل؟",
+   "bytes": 24192
+  },
+  {
+   "line": 201,
+   "file": "day30-line201.mp3",
+   "sentence_id": "ja-b1-day30r-201",
+   "ja": "日本で仕事を続けたいです。",
+   "ar": "عايز أكمل شغل في اليابان",
+   "bytes": 33024
+  },
+  {
+   "line": 202,
+   "file": "day30-line202.mp3",
+   "sentence_id": "ja-b1-day30r-202",
+   "ja": "もっと日本語を上達させたいです。",
+   "ar": "عايز أحسّن يابانيتي أكتر",
+   "bytes": 32064
+  },
+  {
+   "line": 203,
+   "file": "day30-line203.mp3",
+   "sentence_id": "ja-b1-day30r-203",
+   "ja": "いつか自分の会社を作りたいです。",
+   "ar": "يوم من الأيام عايز أعمل شركتي",
+   "bytes": 31104
+  },
+  {
+   "line": 204,
+   "file": "day30-line204.mp3",
+   "sentence_id": "ja-b1-day30r-204",
+   "ja": "そのために貯金しています。",
+   "ar": "بوفّر فلوس عشان كده",
+   "bytes": 24192
+  },
+  {
+   "line": 205,
+   "file": "day30-line205.mp3",
+   "sentence_id": "ja-b1-day30r-205",
+   "ja": "家族と一緒に旅行するつもりです。",
+   "ar": "ناوي أسافر مع عيلتي",
+   "bytes": 27648
+  },
+  {
+   "line": 206,
+   "file": "day30-line206.mp3",
+   "sentence_id": "ja-b1-day30r-206",
+   "ja": "五年後はどうなっているでしょう。",
+   "ar": "بعد 5 سنين هنبقى فين؟",
+   "bytes": 25344
+  },
+  {
+   "line": 207,
+   "file": "day30-line207.mp3",
+   "sentence_id": "ja-b1-day30r-207",
+   "ja": "29日目: レベル3のまとめ",
+   "ar": "اليوم 29: ملخص المستوى التالت",
+   "bytes": 30912
+  },
+  {
+   "line": 208,
+   "file": "day30-line208.mp3",
+   "sentence_id": "ja-b1-day30r-208",
+   "ja": "このレベルでたくさん表現を覚えました。",
+   "ar": "اتعلمت تعبيرات كتير في المستوى ده",
+   "bytes": 31872
+  },
+  {
+   "line": 209,
+   "file": "day30-line209.mp3",
+   "sentence_id": "ja-b1-day30r-209",
+   "ja": "漢字も少しずつ読めるようになりました。",
+   "ar": "بقيت أقرا الكانجي شوية شوية",
+   "bytes": 38208
+  },
+  {
+   "line": 210,
+   "file": "day30-line210.mp3",
+   "sentence_id": "ja-b1-day30r-210",
+   "ja": "自分のことを詳しく説明できます。",
+   "ar": "أقدر أشرح عن نفسي بالتفصيل",
+   "bytes": 32064
+  },
+  {
+   "line": 211,
+   "file": "day30-line211.mp3",
+   "sentence_id": "ja-b1-day30r-211",
+   "ja": "予定や依頼も自然に伝えられます。",
+   "ar": "أقدر أوصل المواعيد والطلبات بشكل طبيعي",
+   "bytes": 31872
+  },
+  {
+   "line": 212,
+   "file": "day30-line212.mp3",
+   "sentence_id": "ja-b1-day30r-212",
+   "ja": "まだ間違えることもあります。",
+   "ar": "لسه بغلط أحياناً",
+   "bytes": 22848
+  },
+  {
+   "line": 213,
+   "file": "day30-line213.mp3",
+   "sentence_id": "ja-b1-day30r-213",
+   "ja": "間違いを恐れずに話すことが大切です。",
+   "ar": "مهم تتكلم من غير خوف من الغلط",
+   "bytes": 41088
+  },
+  {
+   "line": 214,
+   "file": "day30-line214.mp3",
+   "sentence_id": "ja-b1-day30r-214",
+   "ja": "毎日少しずつ練習を続けています。",
+   "ar": "بكمل تمرين كل يوم شوية",
+   "bytes": 38592
+  },
+  {
+   "line": 215,
+   "file": "day30-line215.mp3",
+   "sentence_id": "ja-b1-day30r-215",
+   "ja": "よくできました！このレベルを全部終わりました。",
+   "ar": "برافو! خلصت المستوى كله",
+   "bytes": 36672
+  },
+  {
+   "line": 216,
+   "file": "day30-line216.mp3",
+   "sentence_id": "ja-b1-day30r-216",
+   "ja": "復習をもう一度見て、それから次のレベルへ行きます。",
+   "ar": "شوف المراجعة تاني، وبعدها نروح للمستوى اللي بعده",
+   "bytes": 41664
+  }
+ ]
+}
