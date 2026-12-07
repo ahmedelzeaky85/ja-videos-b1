@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "ja-b1-day23-s01",
+   "ja": "日本に来たとき、少し不安でした。",
+   "ar": "لما جيت اليابان كنت قلقان شوية",
+   "bytes": 24768
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "ja-b1-day23-s02",
+   "ja": "最初は言葉が分かりませんでした。",
+   "ar": "في الأول مكنتش فاهم الكلام",
+   "bytes": 22848
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "ja-b1-day23-s03",
+   "ja": "半年たって、生活に慣れました。",
+   "ar": "بعد نص سنة اتعودت على الحياة",
+   "bytes": 24768
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "ja-b1-day23-s04",
+   "ja": "日本語が少しずつ上手になりました。",
+   "ar": "يابانيتي بتحسن شوية شوية",
+   "bytes": 29184
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "ja-b1-day23-s05",
+   "ja": "前より自信がつきました。",
+   "ar": "بقيت واثق في نفسي أكتر من الأول",
+   "bytes": 23232
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "ja-b1-day23-s06",
+   "ja": "仕事のやり方が変わりました。",
+   "ar": "طريقة شغلي اتغيرت",
+   "bytes": 20352
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "ja-b1-day23-s07",
+   "ja": "経験から多くを学びました。",
+   "ar": "اتعلمت كتير من التجربة",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "ja-b1-day23-s08",
+   "ja": "もう一度同じことをしたいですか。",
+   "ar": "عايز تعمل نفس الحاجة تاني؟",
+   "bytes": 28992
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "ja-b1-day23-s09",
+   "ja": "失敗から学ぶことが大切です。",
+   "ar": "مهم تتعلم من الغلط",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "ja-b1-day23-s10",
+   "ja": "これからも頑張りたいと思います。",
+   "ar": "ناوي أشد حيلي كمان",
+   "bytes": 19392
+  }
+ ]
+}
