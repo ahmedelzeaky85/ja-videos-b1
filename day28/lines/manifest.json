@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "ja-b1-day28-s01",
+   "ja": "将来は何をしたいですか。",
+   "ar": "عايز تعمل إيه في المستقبل؟",
+   "bytes": 19008
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "ja-b1-day28-s02",
+   "ja": "日本で仕事を続けたいです。",
+   "ar": "عايز أكمل شغل في اليابان",
+   "bytes": 23424
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "ja-b1-day28-s03",
+   "ja": "もっと日本語を上達させたいです。",
+   "ar": "عايز أحسّن يابانيتي أكتر",
+   "bytes": 23424
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "ja-b1-day28-s04",
+   "ja": "いつか自分の会社を作りたいです。",
+   "ar": "يوم من الأيام عايز أعمل شركتي",
+   "bytes": 26304
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "ja-b1-day28-s05",
+   "ja": "そのために貯金しています。",
+   "ar": "بوفّر فلوس عشان كده",
+   "bytes": 20352
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "ja-b1-day28-s06",
+   "ja": "家族と一緒に旅行するつもりです。",
+   "ar": "ناوي أسافر مع عيلتي",
+   "bytes": 23808
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "ja-b1-day28-s07",
+   "ja": "五年後はどうなっているでしょう。",
+   "ar": "بعد 5 سنين هنبقى فين؟",
+   "bytes": 21504
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "ja-b1-day28-s08",
+   "ja": "夢を持つことは大切です。",
+   "ar": "مهم يكون عندك حلم",
+   "bytes": 23808
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "ja-b1-day28-s09",
+   "ja": "計画を立てて少しずつ進みます。",
+   "ar": "بحط خطة وبمشي شوية شوية",
+   "bytes": 21888
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "ja-b1-day28-s10",
+   "ja": "きっと実現できると信じています。",
+   "ar": "أنا مؤمن إنه هيتحقق",
+   "bytes": 21888
+  }
+ ]
+}
