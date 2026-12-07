@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "ja-b1-day27-s01",
+   "ja": "最近のニュースを見ましたか。",
+   "ar": "شوفت الأخبار الأخيرة؟",
+   "bytes": 19584
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "ja-b1-day27-s02",
+   "ja": "ニュースで地震のことを知りました。",
+   "ar": "عرفت بالزلزال من الأخبار",
+   "bytes": 20352
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "ja-b1-day27-s03",
+   "ja": "物の値段が上がっています。",
+   "ar": "الأسعار بتغلى",
+   "bytes": 19008
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "ja-b1-day27-s04",
+   "ja": "社会の問題について話しました。",
+   "ar": "اتكلمنا عن مشاكل المجتمع",
+   "bytes": 19392
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "ja-b1-day27-s05",
+   "ja": "政府は対策を考えています。",
+   "ar": "الحكومة بتفكر في حلول",
+   "bytes": 19968
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "ja-b1-day27-s06",
+   "ja": "多くの人が環境を心配しています。",
+   "ar": "ناس كتير قلقانة على البيئة",
+   "bytes": 23808
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "ja-b1-day27-s07",
+   "ja": "若い人の意見も大切です。",
+   "ar": "رأي الشباب مهم كمان",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "ja-b1-day27-s08",
+   "ja": "この問題は簡単ではありません。",
+   "ar": "المشكلة دي مش سهلة",
+   "bytes": 25344
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "ja-b1-day27-s09",
+   "ja": "少しずつ変わってきていると思います。",
+   "ar": "أنا شايف إن الدنيا بتتغير شوية شوية",
+   "bytes": 22848
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "ja-b1-day27-s10",
+   "ja": "自分にできることから始めましょう。",
+   "ar": "نبدأ بالحاجة اللي نقدر نعملها",
+   "bytes": 22272
+  }
+ ]
+}
