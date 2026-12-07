@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "ja-b1-day26-s01",
+   "ja": "日本では靴を脱いで部屋に入ります。",
+   "ar": "في اليابان بتقلع الجزمة قبل ما تدخل",
+   "bytes": 32064
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "ja-b1-day26-s02",
+   "ja": "お辞儀は大切な習慣です。",
+   "ar": "الانحناء عادة مهمة",
+   "bytes": 20352
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "ja-b1-day26-s03",
+   "ja": "食事の前に「いただきます」と言います。",
+   "ar": "قبل الأكل بتقول «إيتاداكيماس»",
+   "bytes": 32832
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "ja-b1-day26-s04",
+   "ja": "お祭りは地域によって違います。",
+   "ar": "المهرجانات بتختلف من منطقة لمنطقة",
+   "bytes": 67968
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "ja-b1-day26-s05",
+   "ja": "神社でお願いをします。",
+   "ar": "بتدعي في المعبد",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "ja-b1-day26-s06",
+   "ja": "年上の人には敬語を使います。",
+   "ar": "بتستخدم أسلوب مؤدب مع الكبار",
+   "bytes": 37824
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "ja-b1-day26-s07",
+   "ja": "時間を守ることをとても大切にします。",
+   "ar": "الالتزام بالوقت مهم جداً عندهم",
+   "bytes": 111744
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "ja-b1-day26-s08",
+   "ja": "チップを払う習慣はありません。",
+   "ar": "مفيش عادة البقشيش",
+   "bytes": 27264
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "ja-b1-day26-s09",
+   "ja": "季節の行事を楽しみます。",
+   "ar": "بيستمتعوا بمناسبات كل فصل",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "ja-b1-day26-s10",
+   "ja": "文化の違いを理解するのは面白いです。",
+   "ar": "فهم اختلاف الثقافات ممتع",
+   "bytes": 28032
+  }
+ ]
+}
