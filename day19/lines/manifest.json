@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "ja-b1-day19-s01",
+   "ja": "大学で何を勉強しましたか。",
+   "ar": "درست إيه في الجامعة؟",
+   "bytes": 22272
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "ja-b1-day19-s02",
+   "ja": "工学を専攻しました。",
+   "ar": "تخصصت هندسة",
+   "bytes": 17472
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "ja-b1-day19-s03",
+   "ja": "卒業して五年になります。",
+   "ar": "بقالي 5 سنين متخرج",
+   "bytes": 20928
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "ja-b1-day19-s04",
+   "ja": "最近オンラインで授業を受けています。",
+   "ar": "قريب باخد دروس أونلاين",
+   "bytes": 26112
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "ja-b1-day19-s05",
+   "ja": "この文法がまだよく分かりません。",
+   "ar": "القاعدة دي لسه مش فاهمها كويس",
+   "bytes": 21504
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "ja-b1-day19-s06",
+   "ja": "宿題はもう終わりましたか。",
+   "ar": "خلصت الواجب؟",
+   "bytes": 19968
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "ja-b1-day19-s07",
+   "ja": "もう一度説明してもらえますか。",
+   "ar": "ممكن تشرح تاني؟",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "ja-b1-day19-s08",
+   "ja": "毎日単語を二十個覚えています。",
+   "ar": "بحفظ كل يوم 20 كلمة",
+   "bytes": 29184
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "ja-b1-day19-s09",
+   "ja": "試験に合格できてうれしいです。",
+   "ar": "مبسوط إني نجحت في الامتحان",
+   "bytes": 21312
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "ja-b1-day19-s10",
+   "ja": "復習することが一番大切です。",
+   "ar": "المراجعة أهم حاجة",
+   "bytes": 24384
+  }
+ ]
+}
