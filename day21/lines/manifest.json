@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "ja-b1-day21-s01",
+   "ja": "ちょっとお願いがあるんですが。",
+   "ar": "عندي طلب صغير",
+   "bytes": 17664
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "ja-b1-day21-s02",
+   "ja": "この書類を翻訳してもらえますか。",
+   "ar": "ممكن تترجم الورق ده؟",
+   "bytes": 34752
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "ja-b1-day21-s03",
+   "ja": "金曜日までにできますか。",
+   "ar": "تقدر تخلصه قبل الجمعة؟",
+   "bytes": 18048
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "ja-b1-day21-s04",
+   "ja": "今日はちょっと難しいです。",
+   "ar": "النهاردة صعب شوية",
+   "bytes": 15552
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "ja-b1-day21-s05",
+   "ja": "代わりに明日でもいいですか。",
+   "ar": "ينفع بكرة بدلها؟",
+   "bytes": 22272
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "ja-b1-day21-s06",
+   "ja": "申し訳ないですが、できません。",
+   "ar": "آسف، مش هقدر",
+   "bytes": 23232
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "ja-b1-day21-s07",
+   "ja": "せっかくですが、遠慮します。",
+   "ar": "شكراً على العرض، بس هعتذر",
+   "bytes": 23808
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "ja-b1-day21-s08",
+   "ja": "手伝ってくれて助かりました。",
+   "ar": "ساعدتني كتير، تسلم",
+   "bytes": 17472
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "ja-b1-day21-s09",
+   "ja": "忙しいのにすみません。",
+   "ar": "آسف إني بزعجك وإنت مشغول",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "ja-b1-day21-s10",
+   "ja": "また今度お願いします。",
+   "ar": "هطلب منك تاني المرة الجاية",
+   "bytes": 18048
+  }
+ ]
+}
